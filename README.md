@@ -1,6 +1,6 @@
 # L&D Competency, Onboarding and Career Progression Platform
 
-**Repository:** https://github.com/Sushmit-32/enterprise-ld-ai-platform
+**Repository:** https://github.com/2025ac05841-hub/enterprise-ld-ai-platform
 
 Working local prototype for the BITS Pilani **Architecting AI Systems, Assignment I** use case. The system assesses employees, finds competency gaps, generates prerequisite-aware learning plans, scores rubric-based evaluations, and recalculates timelines when learning capacity or deadlines change.
 
@@ -19,7 +19,7 @@ Data quality evidence from the seeded run: **256 PASS / 12 QUARANTINE**, includi
 ## Quick start (Windows PowerShell)
 
 ```powershell
-git clone https://github.com/Sushmit-32/enterprise-ld-ai-platform.git
+git clone https://github.com/2025ac05841-hub/enterprise-ld-ai-platform.git
 cd enterprise-ld-ai-platform
 python -m pip install -e .
 python scripts\seed_synthetic_data.py --force
