@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ld-competency-platform"
+version = "0.1.0"
+description = "BITS Pilani Architecting AI Systems Assignment I - L&D competency, onboarding and career progression platform"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "pydantic>=2.6",
+  "pydantic-settings>=2.2",
+  "pandas>=2.0",
+  "duckdb>=1.0",
+  "chromadb>=0.5",
+  "streamlit>=1.30",
+  "pytest>=8.0",
+  "httpx>=0.27",
+  "networkx>=3.0",
+  "PyYAML>=6.0",
+  "Jinja2>=3.1",
+  "python-docx>=1.1",
+  "pypdf>=4.0",
+  "python-dotenv>=1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

@@ -1,0 +1,97 @@
+roles:
+  employee:
+    description: Learner viewing own plan and evidence
+    can_view_own: true
+    can_view_team: false
+    can_view_all_plans: false
+    can_approve_plan: false
+    can_view_interview_notes: false
+    can_view_promotion_committee: false
+    can_view_raw_pii: false
+    can_view_quarantine: false
+    can_view_audit: false
+    can_manage_catalogue: false
+  manager:
+    description: Reporting, hiring or PoC manager
+    can_view_own: true
+    can_view_team: true
+    can_view_all_plans: false
+    can_approve_plan: true
+    can_view_interview_notes: false
+    can_view_promotion_committee: false
+    can_view_raw_pii: false
+    can_view_quarantine: false
+    can_view_audit: false
+    can_manage_catalogue: false
+  lnd_partner:
+    description: L&D partner owning catalogue, plans and policy
+    can_view_own: true
+    can_view_team: true
+    can_view_all_plans: true
+    can_approve_plan: true
+    can_view_interview_notes: masked
+    can_view_promotion_committee: masked
+    can_view_raw_pii: false
+    can_view_quarantine: true
+    can_view_audit: masked
+    can_manage_catalogue: true
+  sme:
+    description: SME assessor for assigned evaluations
+    can_view_own: true
+    can_view_team: false
+    can_view_all_plans: false
+    can_approve_plan: false
+    can_view_interview_notes: false
+    can_view_promotion_committee: false
+    can_view_raw_pii: false
+    can_view_quarantine: false
+    can_view_audit: false
+    can_manage_catalogue: false
+  hr:
+    description: HR / People Ops
+    can_view_own: true
+    can_view_team: true
+    can_view_all_plans: true
+    can_approve_plan: true
+    can_view_interview_notes: true
+    can_view_promotion_committee: true
+    can_view_raw_pii: true
+    can_view_quarantine: true
+    can_view_audit: masked
+    can_manage_catalogue: false
+  auditor:
+    description: Compliance auditor (read-only, masked)
+    can_view_own: false
+    can_view_team: false
+    can_view_all_plans: true
+    can_approve_plan: false
+    can_view_interview_notes: masked
+    can_view_promotion_committee: masked
+    can_view_raw_pii: false
+    can_view_quarantine: true
+    can_view_audit: true
+    can_manage_catalogue: false
+  data_steward:
+    description: Data quality steward
+    can_view_own: true
+    can_view_team: false
+    can_view_all_plans: false
+    can_approve_plan: false
+    can_view_interview_notes: false
+    can_view_promotion_committee: false
+    can_view_raw_pii: false
+    can_view_quarantine: true
+    can_view_audit: masked
+    can_manage_catalogue: false
+  administrator:
+    description: Platform administrator (no business decisions)
+    can_view_own: true
+    can_view_team: false
+    can_view_all_plans: true
+    can_approve_plan: false
+    can_view_interview_notes: false
+    can_view_promotion_committee: false
+    can_view_raw_pii: false
+    can_view_quarantine: true
+    can_view_audit: true
+    can_manage_catalogue: true

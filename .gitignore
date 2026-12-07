@@ -1,0 +1,52 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/
+
+# Generated runtime data and databases
+data/runtime/
+data/synthetic/
+!data/synthetic/.gitkeep
+artifacts/
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.db
+*.parquet
+*.log
+logs/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Submission bundles
+*.zip
+*.7z
+submission/

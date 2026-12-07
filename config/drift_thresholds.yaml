@@ -1,0 +1,15 @@
+psi:
+  stable: 0.10
+  monitor: 0.25
+missingness_delta:
+  stable: 0.02
+  monitor: 0.05
+plan_acceptance_drop:
+  stable: 0.05
+  monitor: 0.10
+schedule_slippage:
+  stable: 0.10
+  monitor: 0.20
+fairness_gap:
+  stable: 0.05
+  monitor: 0.10

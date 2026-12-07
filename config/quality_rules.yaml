@@ -1,0 +1,52 @@
+required_fields:
+  employee: [employee_id, full_name, work_email, department, job_family, job_level, current_role_id, manager_id, joining_date, employment_type, status]
+  role: [role_id, title, job_family, level, status]
+  job_description: [jd_id, role_id, title, version, effective_from, status, owner, text]
+  resume: [resume_id, employee_id, document_id, source_file, parsed_text, checksum]
+  interview_feedback: [feedback_id, employee_id, interview_id, round, interviewer_role, overall_recommendation, strengths, improvement_areas, submitted_at]
+  week1_note: [note_id, employee_id, author_role, observed_date, category, note_text]
+  appraisal: [appraisal_id, employee_id, cycle, reviewer_id, ratings, summary, effective_date]
+  feedback_360: [feedback_id, employee_id, reviewer_type, relationship, ratings, submitted_at]
+  project_history: [project_id, employee_id, project_name, role, start_date, tech_stack, delivery_outcome]
+  assignment: [assignment_id, employee_id, type, title, brief_text, current_stack, target_stack, start_date, end_date, manager_id, urgency, status]
+  assignment_milestone: [milestone_id, assignment_id, name, due_datetime, type, hard_deadline]
+  learning_module: [module_id, title, description, duration_hours, level, competencies_covered, version, status, track]
+  module_prerequisite: [module_id, prerequisite_module_id, type]
+  rubric_template: [rubric_id, module_id, version, task_type, task_description, pass_threshold, reviewer_role, evidence_required]
+  schedule_signal: [signal_id, employee_id, signal_type, start_datetime, end_datetime, source_system, approved]
+
+pii:
+  allowed_structured_fields:
+    employee: [work_email, phone, date_of_birth]
+  free_text_fields:
+    - brief_text
+    - note_text
+    - comments
+    - summary
+    - parsed_text
+    - text
+  patterns:
+    email: '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'
+    phone: '(?:\+91[-\s]?)?[6-9]\d{9}'
+    aadhaar: '\b\d{4}[-\s]?\d{4}[-\s]?\d{4}\b'
+    pan: '\b[A-Z]{5}\d{4}[A-Z]\b'
+
+conflicts:
+  appraisal_high_rating: 4
+  low_performance_phrases: ['below expectations', 'does not meet', 'needs improvement']
+  interview_positive_phrases: ['strong hire', 'recommend hire']
+  interview_negative_phrases: ['do not hire', 'strong no hire', 'reject']
+
+versions:
+  require_active_jd: true
+  require_active_rubric: true
+  allow_latest_approved_fallback: true
+
+business_rules:
+  min_weekly_hours: 0
+  max_weekly_hours: 40
+  max_plan_weeks:
+    onboarding: 12
+    promotion: 26
+    poc: 8
+  buffer_ratio: 0.10

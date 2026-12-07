@@ -1,0 +1,9 @@
+groups:
+  - shift_type
+  - leave_in_window
+metrics:
+  - plan_coverage_parity
+  - plan_quality_parity
+  - schedule_feasibility_parity
+threshold: 0.10
+small_cell_suppression: 3
